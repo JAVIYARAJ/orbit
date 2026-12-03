@@ -6939,10 +6939,10 @@ export const LearningPage = ({ learning, setLearning, workstationId, jumpToItem 
             <div className="ring-stats">
               <div className="cell"><div className="l">To learn</div><div className="v">{learning.toLearn.length}</div></div>
               <div className="cell"><div className="l">In progress</div><div className="v" style={{ color: 'var(--accent-hi)' }}>{learning.inProgress.length}</div></div>
-              <div className="cell"><div className="l">Completed</div><div className="v" style={{ color: '#4ade80' }}>{learning.completed.length}</div></div>
+              <div className="cell"><div className="l">Completed</div><div className="v" style={{ color: 'var(--st-done)' }}>{learning.completed.length}</div></div>
               <div className="cell"><div className="l">Est. total</div><div className="v" style={{ fontSize: 14 }}>{totalEst}h</div></div>
               <div className="cell"><div className="l">Logged</div><div className="v" style={{ fontSize: 14, color: 'var(--accent-hi)' }}>{totalLogged}h</div></div>
-              <div className="cell"><div className="l">Revision due</div><div className="v" style={{ fontSize: 14, color: dueForRev.length > 0 ? '#fbbf24' : 'var(--text-3)' }}>{dueForRev.length}</div></div>
+              <div className="cell"><div className="l">Revision due</div><div className="v" style={{ fontSize: 14, color: dueForRev.length > 0 ? 'var(--st-review)' : 'var(--text-3)' }}>{dueForRev.length}</div></div>
             </div>
           </div>
           {/* Weekly goal row */}
@@ -7959,7 +7959,7 @@ export const VaultPage = ({ vault, setVault, workstationId, myRole = 'viewer', w
               {fingerprint || '—'}
             </div>
             <div style={{ marginTop: 12 }}>ENCRYPTED AT REST</div>
-            <div style={{ color: '#4ade80', marginTop: 4 }}>AES-256-GCM</div>
+            <div style={{ color: 'var(--st-done)', marginTop: 4 }}>AES-256-GCM</div>
           </div>
         </div>
 

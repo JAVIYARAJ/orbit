@@ -307,12 +307,10 @@
 
 [data-theme="light"] .tcard {
   background: var(--bg-0) !important;
-  border-color: var(--border) !important;
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04) !important;
 }
 
 [data-theme="light"] .tcard:hover {
-  border-color: var(--border-3) !important;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08) !important;
 }
 
@@ -1446,7 +1444,7 @@ body.texture-grid::before {
 .sb-brand .v {
   color: var(--text-3);
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   margin-left: auto;
   letter-spacing: 0.05em;
 }
@@ -1471,7 +1469,7 @@ body.texture-grid::before {
 .sb-section {
   padding: 16px 14px 8px;
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--text-3);
@@ -1584,7 +1582,7 @@ body.texture-grid::before {
 .sb-item .kbd {
   margin-left: auto;
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   color: var(--text-3);
   white-space: nowrap;
   flex: none;
@@ -1750,7 +1748,7 @@ body.texture-grid::before {
   color: var(--text-2);
   padding: 7px 10px;
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.06em;
   border-radius: 6px;
   display: flex;
@@ -1839,7 +1837,7 @@ body.texture-grid::before {
   padding: 2px 7px;
   background: var(--bg-3);
   border: 1px solid var(--border-3);
-  font-size: 9px;
+  font-size: 10px;
   color: var(--text-2);
   border-radius: 5px;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
@@ -2081,7 +2079,7 @@ body.texture-grid::before {
   align-items: center;
   gap: 6px;
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   padding: 3px 8px;
@@ -2112,19 +2110,19 @@ body.texture-grid::before {
 }
 
 .pill.review {
-  color: #ff9500;
+  color: var(--st-review);
   border-color: rgba(255, 149, 0, 0.25);
   background: rgba(255, 149, 0, 0.08);
 }
 
 .pill.done {
-  color: #25d366;
+  color: var(--st-done);
   border-color: rgba(37, 211, 102, 0.25);
   background: rgba(37, 211, 102, 0.08);
 }
 
 .pill.hold {
-  color: #ff3d3d;
+  color: var(--st-hold);
   border-color: rgba(255, 61, 61, 0.25);
   background: rgba(255, 61, 61, 0.08);
 }
@@ -2135,7 +2133,7 @@ body.texture-grid::before {
 }
 
 .tag-more {
-  font-size: 9px;
+  font-size: 10px;
   color: var(--text-3);
   font-family: var(--f-mono);
   background: var(--bg-3);
@@ -2193,7 +2191,7 @@ body.texture-grid::before {
 
 .tag {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   padding: 2px 7px;
   border: 1px solid var(--border-2);
   color: var(--text-2);
@@ -2261,7 +2259,7 @@ body.texture-grid::before {
 
 .card-h .lbl {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--text-3);
@@ -2277,7 +2275,7 @@ body.texture-grid::before {
   align-items: center;
   color: var(--text-3);
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.06em;
 }
 
@@ -2556,7 +2554,7 @@ body.texture-grid::before {
 
 .an-kpi-label {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--text-3);
@@ -2592,11 +2590,11 @@ body.texture-grid::before {
 }
 
 .an-kpi-delta.up {
-  color: #25d366;
+  color: var(--st-done);
 }
 
 .an-kpi-delta.dn {
-  color: #ff3d3d;
+  color: var(--st-hold);
 }
 
 /* Two-column main layout */
@@ -2870,12 +2868,12 @@ body.texture-grid::before {
 
 .an-insight.positive .an-insight-ic {
   background: rgba(37, 211, 102, 0.12);
-  color: #25d366;
+  color: var(--st-done);
 }
 
 .an-insight.warning .an-insight-ic {
   background: rgba(255, 149, 0, 0.12);
-  color: #ff9500;
+  color: var(--st-review);
 }
 
 .an-insight.info .an-insight-ic {
@@ -2967,7 +2965,7 @@ body.texture-grid::before {
 
 .kpi-badge {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 700;
   padding: 4px 8px;
   background: rgba(0, 153, 255, 0.15);
@@ -2979,7 +2977,7 @@ body.texture-grid::before {
 
 .kpi-badge.earnings {
   background: rgba(37, 211, 102, 0.15);
-  color: #25d366;
+  color: var(--st-done);
 }
 
 .project-card {
@@ -3154,12 +3152,12 @@ body.texture-grid::before {
 
 .status-pill.done {
   background: rgba(37, 211, 102, 0.1);
-  color: #25d366;
+  color: var(--st-done);
 }
 
 .status-pill.review {
   background: rgba(255, 149, 0, 0.1);
-  color: #ff9500;
+  color: var(--st-review);
 }
 
 .status-pill.planning {
@@ -3174,7 +3172,7 @@ body.texture-grid::before {
 
 .kpi-badge.orange {
   background: rgba(255, 149, 0, 0.15);
-  color: #ff9500;
+  color: var(--st-review);
 }
 
 .kpi-badge.done {
@@ -3884,7 +3882,7 @@ body.texture-grid::before {
 
 .collab-member-you-badge {
   background: rgba(255, 255, 255, 0.1);
-  font-size: 9px;
+  font-size: 10px;
   padding: 2px 5px;
   border-radius: 4px;
   text-transform: uppercase;
@@ -4345,11 +4343,11 @@ button.collab-role-pill:hover:not(:disabled) {
 }
 
 .integration-item.connected .integration-status {
-  color: #25d366;
+  color: var(--st-done);
 }
 
 .integration-item.pending .integration-status {
-  color: #ff9500;
+  color: var(--st-review);
 }
 
 .integration-item.disconnected .integration-status {
@@ -4659,7 +4657,7 @@ button.collab-role-pill:hover:not(:disabled) {
 
 .stat-grid .cell .l {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--text-3);
@@ -4681,11 +4679,11 @@ button.collab-role-pill:hover:not(:disabled) {
 }
 
 .stat-grid .cell .d.up {
-  color: #25d366;
+  color: var(--st-done);
 }
 
 .stat-grid .cell .d.dn {
-  color: #ff3d3d;
+  color: var(--st-hold);
 }
 
 .qbar {
@@ -4726,7 +4724,7 @@ button.collab-role-pill:hover:not(:disabled) {
 .qbar .qbtn .k {
   margin-left: auto;
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   color: var(--text-3);
 }
 
@@ -4785,7 +4783,7 @@ button.collab-role-pill:hover:not(:disabled) {
 
 .task-row .meta {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   color: var(--text-3);
   display: flex;
   gap: 12px;
@@ -4957,7 +4955,7 @@ button.collab-role-pill:hover:not(:disabled) {
 
 .pc-type {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   color: var(--text-3);
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -5024,7 +5022,7 @@ button.collab-role-pill:hover:not(:disabled) {
 
 .pc-dates {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   color: var(--text-3);
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -5926,7 +5924,7 @@ button.collab-role-pill:hover:not(:disabled) {
 
 .tpanel-prop-label {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.1em;
   color: var(--text-3);
   text-transform: uppercase;
@@ -6077,7 +6075,7 @@ button.collab-role-pill:hover:not(:disabled) {
 
 .tt-stat-label {
   font-family: var(--f-mono);
-  font-size: 8px;
+  font-size: 10px;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -6124,7 +6122,7 @@ button.collab-role-pill:hover:not(:disabled) {
 
 .tt-unit {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   color: var(--text-3);
   font-weight: 500;
   margin-right: 2px;
@@ -6176,7 +6174,7 @@ button.collab-role-pill:hover:not(:disabled) {
   border: 1px solid var(--border);
   color: var(--text-3);
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 600;
   padding: 4px 6px;
   border-radius: 4px;
@@ -6214,7 +6212,7 @@ button.collab-role-pill:hover:not(:disabled) {
 
 .tt-log-label {
   font-family: var(--f-mono);
-  font-size: 8px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.05em;
   color: var(--text-3);
@@ -6364,7 +6362,7 @@ button.collab-role-pill:hover:not(:disabled) {
 
 .add-task-est-unit {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   color: var(--text-3);
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -6890,7 +6888,7 @@ button.collab-role-pill:hover:not(:disabled) {
 
 .ring-stats .cell .l {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--text-3);
@@ -6938,7 +6936,7 @@ button.collab-role-pill:hover:not(:disabled) {
 
 .learn-rev-cat {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -6970,7 +6968,7 @@ button.collab-role-pill:hover:not(:disabled) {
   gap: 5px;
   font-family: var(--f-mono);
   font-size: 10px;
-  color: #fbbf24;
+  color: var(--st-review);
   background: rgba(251, 191, 36, 0.06);
   border: 1px solid rgba(251, 191, 36, 0.2);
   padding: 2px 8px;
@@ -7215,7 +7213,7 @@ button.collab-role-pill:hover:not(:disabled) {
 
 /* ── Difficulty badge (card) ── */
 .lcard-diff {
-  font-size: 8px;
+  font-size: 10px;
   font-family: var(--f-mono);
   font-weight: 700;
   text-transform: uppercase;
@@ -7651,12 +7649,12 @@ button.collab-role-pill:hover:not(:disabled) {
 }
 
 .learn-goal-achieved strong {
-  color: #4ade80;
+  color: var(--st-done);
   font-weight: 600;
 }
 
 .learn-goal-achieved svg {
-  color: #4ade80;
+  color: var(--st-done);
   flex-shrink: 0;
 }
 
@@ -7715,7 +7713,7 @@ button.collab-role-pill:hover:not(:disabled) {
 .learn-tab-badge {
   background: #fbbf24;
   color: #121214;
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 700;
   padding: 1px 5px;
   border-radius: 6px;
@@ -8009,9 +8007,9 @@ button.collab-role-pill:hover:not(:disabled) {
 
 .lcard-rev-pill {
   font-family: var(--f-mono);
-  font-size: 8px;
+  font-size: 10px;
   font-weight: 700;
-  color: #fbbf24;
+  color: var(--st-review);
   background: rgba(251, 191, 36, 0.1);
   border: 1px solid rgba(251, 191, 36, 0.2);
   padding: 2px 6px;
@@ -8058,7 +8056,7 @@ button.collab-role-pill:hover:not(:disabled) {
 }
 
 .lcard-act-on {
-  color: #fbbf24 !important;
+  color: var(--st-review) !important;
   border-color: rgba(251, 191, 36, 0.3) !important;
   background: rgba(251, 191, 36, 0.05) !important;
 }
@@ -8201,7 +8199,7 @@ button.collab-role-pill:hover:not(:disabled) {
 
 .log-preview-labels .pct-change {
   font-family: var(--f-mono);
-  color: #4ade80;
+  color: var(--st-done);
 }
 
 .log-preview-bar {
@@ -8271,7 +8269,7 @@ button.collab-role-pill:hover:not(:disabled) {
 }
 
 .log-det-session {
-  color: #4ade80;
+  color: var(--st-done);
   font-weight: 600;
 }
 
@@ -8283,7 +8281,7 @@ button.collab-role-pill:hover:not(:disabled) {
   display: flex;
   justify-content: space-between;
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   text-transform: uppercase;
   color: var(--text-3);
   letter-spacing: 0.04em;
@@ -8412,11 +8410,11 @@ button.collab-role-pill:hover:not(:disabled) {
 }
 
 .lcard-meta-ok {
-  color: #4ade80;
+  color: var(--st-done);
 }
 
 .lcard-meta-warn {
-  color: #fbbf24;
+  color: var(--st-review);
 }
 
 /* note */
@@ -8789,7 +8787,7 @@ button.collab-role-pill:hover:not(:disabled) {
   padding: 10px 16px;
   background: rgba(217, 119, 6, 0.08);
   border: 1px solid rgba(217, 119, 6, 0.25);
-  color: #fbbf24;
+  color: var(--st-review);
   font-family: var(--f-mono);
   font-size: 11px;
   margin-bottom: 16px;
@@ -9207,7 +9205,7 @@ button.collab-role-pill:hover:not(:disabled) {
   align-items: center;
   gap: 4px;
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   color: var(--text-3);
   letter-spacing: 0.06em;
 }
@@ -9283,11 +9281,11 @@ button.collab-role-pill:hover:not(:disabled) {
 }
 
 .health-grid .cell .v.ok {
-  color: #4ade80;
+  color: var(--st-done);
 }
 
 .health-grid .cell .v.warn {
-  color: #fbbf24;
+  color: var(--st-review);
 }
 
 .health-grid .cell .v.bad {
@@ -9383,7 +9381,7 @@ button.collab-role-pill:hover:not(:disabled) {
 
 .nf-count {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   color: var(--text-3);
   background: var(--bg-3);
   padding: 1px 6px;
@@ -9522,7 +9520,7 @@ button.collab-role-pill:hover:not(:disabled) {
 
 .nf-row .nf-count {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   color: var(--text-3);
   background: var(--bg-3);
   padding: 1px 6px;
@@ -9903,7 +9901,7 @@ button.collab-role-pill:hover:not(:disabled) {
 
 .notes-quick .lbl {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   color: var(--text-3);
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -9922,7 +9920,7 @@ button.collab-role-pill:hover:not(:disabled) {
   gap: 5px;
   padding: 10px 12px 4px;
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--text-3);
@@ -9959,7 +9957,7 @@ button.collab-role-pill:hover:not(:disabled) {
 
 .note-item .m {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   color: var(--text-4);
   margin-top: 4px;
   display: flex;
@@ -9981,7 +9979,7 @@ button.collab-role-pill:hover:not(:disabled) {
   border: none;
   cursor: pointer;
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.1em;
   color: var(--text-3);
 }
@@ -9996,7 +9994,7 @@ button.collab-role-pill:hover:not(:disabled) {
   color: var(--text-3);
   border-radius: 3px;
   padding: 1px 5px;
-  font-size: 9px;
+  font-size: 10px;
 }
 
 .notes-trash-list {
@@ -10368,11 +10366,11 @@ button.collab-role-pill:hover:not(:disabled) {
 }
 
 .note-pin-btn.pinned {
-  color: #fbbf24;
+  color: var(--st-review);
 }
 
 .note-pin-btn:hover {
-  color: #fbbf24;
+  color: var(--st-review);
   background: rgba(251, 191, 36, 0.1);
 }
 
@@ -10385,7 +10383,7 @@ button.collab-role-pill:hover:not(:disabled) {
   border: 1px solid transparent;
   color: var(--text-4);
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.05em;
   cursor: pointer;
   padding: 2px 6px;
@@ -10396,13 +10394,13 @@ button.collab-role-pill:hover:not(:disabled) {
 
 .note-pin-toggle:hover {
   background: rgba(251, 191, 36, 0.08);
-  color: #fbbf24;
+  color: var(--st-review);
   border-color: rgba(251, 191, 36, 0.2);
 }
 
 .note-pin-toggle.active {
   background: rgba(251, 191, 36, 0.12);
-  color: #fbbf24;
+  color: var(--st-review);
   border-color: rgba(251, 191, 36, 0.25);
 }
 
@@ -10442,7 +10440,7 @@ a.note-wikilink:hover {
 .note-link-hint {
   padding: 6px 12px;
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.06em;
   color: var(--text-4);
   border-bottom: 1px solid var(--border);
@@ -10485,7 +10483,7 @@ a.note-wikilink:hover {
 
 .note-link-folder {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   color: var(--text-4);
   flex-shrink: 0;
 }
@@ -10533,7 +10531,7 @@ mark.note-hl {
   border: 1px solid transparent;
   color: var(--text-4);
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.06em;
   padding: 3px 7px;
   border-radius: 4px;
@@ -12643,7 +12641,7 @@ body.scanlines::after {
 
 .auth-logo-ver {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   color: rgba(255, 255, 255, 0.3);
   letter-spacing: 0.08em;
   margin-left: auto;
@@ -12771,7 +12769,7 @@ body.scanlines::after {
   backdrop-filter: blur(10px);
   white-space: nowrap;
   font-family: var(--f-mono);
-  font-size: 9.5px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.04em;
   color: rgba(255, 255, 255, 0.78);
@@ -12823,7 +12821,7 @@ body.scanlines::after {
 
 .auth-stat-lbl {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.35);
@@ -12970,7 +12968,7 @@ body.scanlines::after {
   gap: 8px;
   background: rgba(37, 211, 102, 0.07);
   border: 1px solid rgba(37, 211, 102, 0.2);
-  color: #4ade80;
+  color: var(--st-done);
   padding: 16px;
   font-size: 13px;
   border-radius: 7px;
@@ -13330,7 +13328,7 @@ body.scanlines::after {
     display: block !important;
     text-align: center;
     font-family: var(--f-mono);
-    font-size: 9px;
+    font-size: 10px;
     letter-spacing: 0.12em;
     color: var(--text-4);
     text-transform: uppercase;
@@ -13475,7 +13473,7 @@ body.scanlines::after {
 
 .ws-role-tag {
   flex-shrink: 0;
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -13549,13 +13547,13 @@ body.scanlines::after {
 }
 
 .ws-panel-foot .label {
-  font-size: 9px;
+  font-size: 10px;
   font-family: var(--f-mono);
   color: var(--text-4);
 }
 
 .ws-panel-foot .kbd {
-  font-size: 9px;
+  font-size: 10px;
   font-family: var(--f-mono);
   background: var(--bg-3);
   color: var(--text-3);
@@ -14251,7 +14249,7 @@ body.scanlines::after {
 }
 
 .settings-form-msg.ok {
-  color: #4ade80;
+  color: var(--st-done);
   background: rgba(74, 222, 128, 0.08);
   border: 1px solid rgba(74, 222, 128, 0.25);
 }
@@ -14417,7 +14415,7 @@ body.scanlines::after {
 }
 
 .status-row-actions .iconbtn.danger:hover {
-  color: #ff3d3d;
+  color: var(--st-hold);
   border-color: #ff3d3d;
   background: rgba(255, 61, 61, 0.1);
 }
@@ -14532,12 +14530,12 @@ body.scanlines::after {
 
 .intg-badge.connected {
   background: rgba(37, 211, 102, 0.15);
-  color: #25d366;
+  color: var(--st-done);
 }
 
 .intg-badge.pending {
   background: rgba(255, 149, 0, 0.15);
-  color: #ff9500;
+  color: var(--st-review);
 }
 
 .intg-badge.disconnected {
@@ -15000,7 +14998,7 @@ body.scanlines::after {
 
 .linked-note-folder {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   color: var(--text-3);
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -15230,7 +15228,7 @@ body.scanlines::after {
 }
 
 .gh-hd-stat-l {
-  font-size: 9px;
+  font-size: 10px;
   color: var(--text-3);
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -15945,7 +15943,7 @@ body.scanlines::after {
 
 .rd-meta-label {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   color: var(--text-4);
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -16093,7 +16091,7 @@ body.scanlines::after {
   color: var(--contrib-4);
   border-radius: 4px;
   padding: 1px 6px;
-  font-size: 9px;
+  font-size: 10px;
   font-family: var(--f-mono);
 }
 
@@ -16905,7 +16903,7 @@ body.scanlines::after {
 }
 
 .intg-real-sub.connected {
-  color: #4ade80;
+  color: var(--st-done);
 }
 
 .intg-gh-av {
@@ -17013,7 +17011,7 @@ body.scanlines::after {
 }
 
 .intg-soon-badge {
-  font-size: 9px;
+  font-size: 10px;
   font-family: var(--f-mono);
   padding: 2px 5px;
   background: var(--bg-3);
@@ -17555,7 +17553,7 @@ body.scanlines::after {
   border-radius: 50%;
   background: var(--bg-4);
   border: 1px solid var(--border-2);
-  font-size: 9px;
+  font-size: 10px;
   font-family: var(--f-mono);
   color: var(--text-3);
   flex-shrink: 0;
@@ -17846,18 +17844,6 @@ body.scanlines::after {
   overflow: hidden;
 }
 
-.cc-welcome-panel::after {
-  content: '';
-  position: absolute;
-  top: 0;
-  right: 15%;
-  width: 150px;
-  height: 150px;
-  background: radial-gradient(circle, rgba(0, 153, 255, 0.06), transparent 70%);
-  filter: blur(10px);
-  pointer-events: none;
-}
-
 .cc-welcome-text h1 {
   font-family: var(--f-display);
   font-size: 32px;
@@ -17882,12 +17868,12 @@ body.scanlines::after {
   align-items: center;
   gap: 8px;
   background: rgba(37, 211, 102, 0.1);
-  color: #25d366;
+  color: var(--st-done);
   border: 1px solid rgba(37, 211, 102, 0.2);
   padding: 4px 10px;
   border-radius: 20px;
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   font-weight: 700;
@@ -17940,7 +17926,7 @@ body.scanlines::after {
 
 .cc-clock-lbl {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   color: var(--text-3);
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -18015,7 +18001,7 @@ body.scanlines::after {
 .cc-quick-btn .k {
   margin-left: auto;
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   padding: 2px 6px;
   background: var(--bg-3);
   border: 1px solid var(--border-2);
@@ -18197,7 +18183,7 @@ body.scanlines::after {
 
 .cc-timer-lbl {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--text-3);
@@ -18283,7 +18269,7 @@ body.scanlines::after {
 
 .cc-stat-pod .lbl {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--text-3);
@@ -18318,11 +18304,11 @@ body.scanlines::after {
 }
 
 .cc-stat-pod .footer-desc.up {
-  color: #25d366;
+  color: var(--st-done);
 }
 
 .cc-stat-pod .footer-desc.dn {
-  color: #ff3d3d;
+  color: var(--st-hold);
 }
 
 .cc-stat-pod .progress-track {
@@ -18403,7 +18389,7 @@ body.scanlines::after {
 }
 
 .cc-task-row .p-badge {
-  font-size: 9px;
+  font-size: 10px;
   font-family: var(--f-mono);
   font-weight: 700;
   padding: 2px 6px;
@@ -18412,13 +18398,13 @@ body.scanlines::after {
 
 .cc-task-row .p-badge.p1 {
   background: rgba(255, 61, 61, 0.15);
-  color: #ff3d3d;
+  color: var(--st-hold);
   border: 1px solid rgba(255, 61, 61, 0.3);
 }
 
 .cc-task-row .p-badge.p2 {
   background: rgba(255, 149, 0, 0.15);
-  color: #ff9500;
+  color: var(--st-review);
   border: 1px solid rgba(255, 149, 0, 0.3);
 }
 
@@ -18537,7 +18523,7 @@ body.scanlines::after {
 
 .cc-temp-copy-btn.copied {
   background: rgba(37, 211, 102, 0.2);
-  color: #25d366;
+  color: var(--st-done);
   border-color: #25d366;
 }
 
@@ -19043,7 +19029,7 @@ body.scanlines::after {
   }
 
   .cc-stat-pod .lbl {
-    font-size: 8px;
+    font-size: 10px;
   }
 
   .cc-stat-pod .footer-desc {
@@ -19385,7 +19371,7 @@ body.scanlines::after {
 }
 
 .iconbtn.danger:hover:not(:disabled) {
-  color: #ff3d3d;
+  color: var(--st-hold);
   border-color: rgba(255, 61, 61, 0.4);
   background: rgba(255, 61, 61, 0.08);
 }
@@ -19406,7 +19392,7 @@ body.scanlines::after {
 
 .member-you {
   display: inline-block;
-  font-size: 9px;
+  font-size: 10px;
   font-family: var(--f-mono);
   background: var(--accent-tint);
   color: var(--accent-hi);
@@ -19446,7 +19432,7 @@ button.role-badge:hover {
 }
 
 .role-badge.role-owner {
-  color: #ff9500;
+  color: var(--st-review);
   border-color: rgba(255, 149, 0, 0.3);
   background: rgba(255, 149, 0, 0.08);
 }
@@ -19458,7 +19444,7 @@ button.role-badge:hover {
 }
 
 .role-badge.role-member {
-  color: #25d366;
+  color: var(--st-done);
   border-color: rgba(37, 211, 102, 0.3);
   background: rgba(37, 211, 102, 0.08);
 }
@@ -19495,7 +19481,7 @@ button.role-badge:hover {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 700;
   color: #fff;
   line-height: 1;
@@ -19523,7 +19509,7 @@ button.role-badge:hover {
 }
 
 .invite-sent-icon {
-  color: #25d366;
+  color: var(--st-done);
 }
 
 .invite-sent-text {
@@ -19586,7 +19572,7 @@ button.role-badge:hover {
 
 .invite-icon.expired {
   background: rgba(255, 61, 61, 0.12);
-  color: #ff3d3d;
+  color: var(--st-hold);
 }
 
 .invite-from {
@@ -19624,7 +19610,7 @@ button.role-badge:hover {
 
 .invite-warn {
   font-size: 12px;
-  color: #ff9500;
+  color: var(--st-review);
   background: rgba(255, 149, 0, 0.1);
   border: 1px solid rgba(255, 149, 0, 0.3);
   border-radius: 6px;
@@ -19634,7 +19620,7 @@ button.role-badge:hover {
 
 .invite-error {
   font-size: 12px;
-  color: #ff3d3d;
+  color: var(--st-hold);
   background: rgba(255, 61, 61, 0.1);
   border: 1px solid rgba(255, 61, 61, 0.3);
   border-radius: 6px;
@@ -19985,7 +19971,7 @@ button.role-badge:hover {
 }
 
 .task-comment-edited {
-  font-size: 8px;
+  font-size: 10px;
   color: var(--accent);
   background: var(--accent-tint);
   border: 1px solid rgba(0, 153, 255, 0.2);
@@ -22184,7 +22170,7 @@ button.role-badge:hover {
 }
 
 .cal-mini-dow {
-  font-size: 9px;
+  font-size: 10px;
   color: var(--text-4);
   text-align: center;
   font-family: var(--f-mono);
@@ -22534,7 +22520,7 @@ button.role-badge:hover {
   }
 
   .cal-main-premium .fc .fc-col-header-cell-cushion {
-    font-size: 9px;
+    font-size: 10px;
     padding: 6px 2px;
   }
 
@@ -22543,7 +22529,7 @@ button.role-badge:hover {
   }
 
   .cal-main-premium .fc .fc-daygrid-more-link {
-    font-size: 9px;
+    font-size: 10px;
   }
 
   .cal-sidebar-premium {
@@ -22658,7 +22644,7 @@ button.role-badge:hover {
 
 /* "busy" badge on the Google filter pill when overlays are active */
 .cal-busy-pill-badge {
-  font-size: 9px;
+  font-size: 10px;
   font-family: var(--f-mono);
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -22917,7 +22903,7 @@ button.role-badge:hover {
 }
 
 .cal-density-compact .cal-ev-premium-time {
-  font-size: 9.5px;
+  font-size: 10px;
 }
 
 .cal-density-compact .cal-main-premium .fc .fc-daygrid-event {
@@ -23742,7 +23728,7 @@ button.role-badge:hover {
 }
 
 .jira-file-graphics .ext-badge {
-  font-size: 8.5px;
+  font-size: 10px;
   font-weight: 700;
   font-family: var(--f-mono);
   padding: 1px 4px;
@@ -23775,7 +23761,7 @@ button.role-badge:hover {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-size: 9.5px;
+  font-size: 10px;
   color: var(--text-3);
 }
 
@@ -23946,7 +23932,7 @@ button.role-badge:hover {
 }
 
 .jira-upload-date {
-  font-size: 9px;
+  font-size: 10px;
   color: var(--text-4);
 }
 
@@ -24766,7 +24752,7 @@ button.role-badge:hover {
 }
 
 .rule-card-paused-badge {
-  font-size: 9px;
+  font-size: 10px;
   font-family: var(--f-mono);
   letter-spacing: 0.08em;
   text-transform: uppercase;

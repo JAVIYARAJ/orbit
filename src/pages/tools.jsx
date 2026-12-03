@@ -1574,7 +1574,7 @@ export const NotesPage = ({ notes, setNotes, noteFolders, setNoteFolders, workst
                     {note.tags.length > 0 && (
                       <>{note.tags.map(t => <span key={t} className="tag" style={{ color: 'var(--accent-hi)', borderColor: 'var(--accent-tint-2)' }}>{t}</span>)}</>
                     )}
-                    {note.pinned && <span className="tag" style={{ color: '#fbbf24', borderColor: 'rgba(251,191,36,0.2)', display: 'inline-flex', alignItems: 'center', gap: 4 }}><Icon name="star" size={9}/>FAVOURITE</span>}
+                    {note.pinned && <span className="tag" style={{ color: 'var(--st-review)', borderColor: 'rgba(251,191,36,0.2)', display: 'inline-flex', alignItems: 'center', gap: 4 }}><Icon name="star" size={9}/>FAVOURITE</span>}
                   </div>
                 </div>
                 <div className="note-preview nfm-body" onClick={handlePreviewClick} dangerouslySetInnerHTML={{ __html: renderBody(body) }} />
@@ -2204,7 +2204,7 @@ export const TimerPage = ({
                               </span>
                             )}
                             {e.isManual && (
-                              <span style={{ fontSize: 9, fontFamily: 'var(--f-mono)', fontWeight: 600, letterSpacing: '0.04em', padding: '2px 6px', borderRadius: 4, background: 'rgba(255,149,0,0.12)', color: '#ff9500', border: '1px solid rgba(255,149,0,0.25)', lineHeight: 1, flexShrink: 0 }}>
+                              <span style={{ fontSize: 9, fontFamily: 'var(--f-mono)', fontWeight: 600, letterSpacing: '0.04em', padding: '2px 6px', borderRadius: 4, background: 'rgba(255,149,0,0.12)', color: 'var(--st-review)', border: '1px solid rgba(255,149,0,0.25)', lineHeight: 1, flexShrink: 0 }}>
                                 MANUAL
                               </span>
                             )}

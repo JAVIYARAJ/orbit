@@ -17,6 +17,7 @@ import { EmailLogPage } from './pages/EmailLog.jsx';
 import { BroadcastPage } from './pages/Broadcast.jsx';
 
 import { Bell, Search, Settings, Sun, Moon } from 'lucide-react';
+import { OrbitLogo } from '../components/orbit-logo.jsx';
 
 const NAV_GROUPS = [
   {
@@ -71,11 +72,7 @@ export function AdminApp({ user, onExit }) {
       <aside className={`fixed lg:static z-50 h-full w-[260px] shrink-0 bg-card/60 backdrop-blur-2xl border-r border-border flex flex-col transition-transform ${mobileOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'}`}>
         <div className="h-16 px-6 flex items-center justify-between border-b border-border shrink-0">
           <div className="flex items-center gap-3 font-black text-lg">
-            <svg width="28" height="28" viewBox="0 0 18 18" fill="none" className="text-primary">
-              <circle cx="9" cy="9" r="3" fill="currentColor" />
-              <circle cx="9" cy="9" r="6" stroke="currentColor" strokeWidth="2" fill="none" />
-              <circle cx="9" cy="3" r="1.5" fill="currentColor" />
-            </svg>
+            <OrbitLogo size={30} />
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-white to-white/70 tracking-tight">Orbit</span> 
             <span className="text-primary/80 font-bold text-xs uppercase tracking-widest mt-1 bg-primary/10 px-1.5 py-0.5 rounded-md">Admin</span>
           </div>

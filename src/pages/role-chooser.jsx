@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import { LayoutDashboard, ShieldCheck, ArrowRight } from 'lucide-react';
+import { OrbitLogo } from '../components/orbit-logo.jsx';
 
 // Shown right after login ONLY when the signed-in account is both a normal
 // user and an admin. Lets them pick which surface to enter.
@@ -16,6 +17,7 @@ export function RoleChooser({ user, onUser, onAdmin }) {
         transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
         className="w-full max-w-2xl text-center"
       >
+        <div className="flex justify-center mb-3"><OrbitLogo size={48} /></div>
         <div className="font-heading font-black text-2xl bg-gradient-to-r from-primary via-primary to-primary/70 bg-clip-text text-transparent mb-3">Orbit</div>
         <h1 className="font-heading text-3xl sm:text-4xl font-black mb-2">Welcome back, {name}</h1>
         <p className="text-foreground/60 mb-10">You have admin access. How would you like to continue?</p>

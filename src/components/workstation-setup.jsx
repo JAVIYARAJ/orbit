@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { createWorkstation } from '../lib/db.js';
+import { OrbitLogo } from './orbit-logo.jsx';
 
 const COLORS = ['#0099ff', '#7C3AED', '#16A34A', '#D97706', '#EF4444', '#EC4899'];
 
@@ -31,11 +32,7 @@ export const WorkstationSetup = ({ onCreated, onCancel, isFirst }) => {
 
         {/* Logo */}
         <div className="ws-setup-logo">
-          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" style={{ flexShrink: 0 }}>
-            <circle cx="9" cy="9" r="3" fill="currentColor" />
-            <circle cx="9" cy="9" r="6" stroke="currentColor" strokeWidth="2" fill="none" />
-            <circle cx="9" cy="3" r="1.5" fill="currentColor" />
-          </svg>
+          <OrbitLogo size={26} />
           <span>Orbit</span>
         </div>
 

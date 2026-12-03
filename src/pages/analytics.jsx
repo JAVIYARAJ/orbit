@@ -285,7 +285,7 @@ export const Analytics = ({
   const taskStatusDist = useMemo(() => statuses
     .map(s => ({
       id: s.id, label: s.label,
-      color: s.color || (s.isDone ? '#25d366' : 'var(--accent)'),
+      color: s.color || (s.isDone ? 'var(--st-done)' : 'var(--accent)'),
       count: parentTasks.filter(t => t.col === s.id).length,
     }))
     .filter(s => s.count > 0),
@@ -339,10 +339,10 @@ export const Analytics = ({
   // ── KPI cards ─────────────────────────────────────────────────────
   const PERIOD_LABEL = { week: 'This Week', month: 'This Month', quarter: 'This Quarter', year: 'This Year' };
   const kpis = [
-    { label: 'Task Completion', value: `${donePct}%`, unit: `${doneTasks} / ${parentTasks.length} tasks`, color: donePct >= 50 ? '#25d366' : '#ff9500', spark: weeklySpark.map(h => Math.min(100, Math.round((h / 8) * 100))) },
+    { label: 'Task Completion', value: `${donePct}%`, unit: `${doneTasks} / ${parentTasks.length} tasks`, color: donePct >= 50 ? 'var(--st-done)' : '#ff9500', spark: weeklySpark.map(h => Math.min(100, Math.round((h / 8) * 100))) },
     { label: 'Hours Logged', value: fmtHrs(periodHours), unit: `${fmtHrs(allHours)} all time`, color: 'var(--accent-hi)', spark: weeklySpark },
     { label: 'Active Projects', value: activeProjs, unit: `of ${projects.length} total`, color: '#0099ff', spark: Array(12).fill(activeProjs) },
-    { label: 'Budget Earned', value: fmtK(earnedBudget), unit: `${fmtK(totalBudget)} total`, color: '#25d366', spark: Array(12).fill(0).map((_, i) => i < 11 ? earnedBudget * (i / 11) : earnedBudget) },
+    { label: 'Budget Earned', value: fmtK(earnedBudget), unit: `${fmtK(totalBudget)} total`, color: 'var(--st-done)', spark: Array(12).fill(0).map((_, i) => i < 11 ? earnedBudget * (i / 11) : earnedBudget) },
     { label: 'Overdue Tasks', value: overdueCt, unit: `${dueSoonCt} due in 7d`, color: overdueCt > 0 ? '#ff3d3d' : '#25d366', spark: Array(12).fill(0).map((_, i) => i === 11 ? overdueCt : 0) },
   ];
 
@@ -443,7 +443,7 @@ export const Analytics = ({
                 <div className="an-card-sub">Study time per {period === 'week' ? 'day' : period === 'year' ? 'month' : 'week'}</div>
               </div>
               {hasLearnData && (
-                <span style={{ fontFamily: 'var(--f-mono)', fontSize: 11, color: '#4ade80', fontWeight: 700 }}>
+                <span style={{ fontFamily: 'var(--f-mono)', fontSize: 11, color: 'var(--st-done)', fontWeight: 700 }}>
                   {fmtHrs(learnTotal)}
                 </span>
               )}
@@ -465,7 +465,7 @@ export const Analytics = ({
                       return (
                         <div style={{ background: 'var(--bg-2)', border: '1px solid var(--border)', borderRadius: 6, padding: '7px 12px', fontSize: 11, fontFamily: 'var(--f-mono)', color: 'var(--text)' }}>
                           <div style={{ color: 'var(--text-3)', marginBottom: 2 }}>{label}</div>
-                          <div style={{ color: '#4ade80' }}>{fmtHrs(payload[0].value)}</div>
+                          <div style={{ color: 'var(--st-done)' }}>{fmtHrs(payload[0].value)}</div>
                         </div>
                       );
                     }} cursor={{ fill: 'rgba(255,255,255,0.04)' }} />
@@ -545,7 +545,7 @@ export const Analytics = ({
                     <div key={row.label} className="an-pipe-row">
                       <div className="an-pipe-label">
                         <span>{row.label}</span>
-                        <span className="an-pipe-amount" style={{ color: row.label === 'Total' ? 'var(--accent-hi)' : row.label === 'Earned' ? '#25d366' : '#ff9500' }}>
+                        <span className="an-pipe-amount" style={{ color: row.label === 'Total' ? 'var(--accent-hi)' : row.label === 'Earned' ? 'var(--st-done)' : '#ff9500' }}>
                           {fmtK(row.amount)}
                         </span>
                       </div>

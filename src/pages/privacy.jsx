@@ -1,5 +1,6 @@
 import { ArrowLeft } from 'lucide-react';
 import { motion } from 'framer-motion';
+import { OrbitLogo } from '../components/orbit-logo.jsx';
 
 // Update this whenever the policy text changes.
 const LAST_UPDATED = 'June 9, 2026';
@@ -144,19 +145,7 @@ export function PrivacyPolicy({ onNavigate }) {
             onClick={() => go('/')}
             className="font-heading font-black text-2xl bg-gradient-to-r from-primary via-primary to-primary/70 bg-clip-text text-transparent flex items-center gap-2"
           >
-            <div className="relative flex items-center justify-center w-6 h-6">
-              <div className="absolute w-2 h-2 bg-primary rounded-full shadow-[0_0_10px_rgba(139,92,246,1)]"></div>
-              <motion.div 
-                animate={{ rotate: 360 }} 
-                transition={{ duration: 12, repeat: Infinity, ease: "linear" }}
-                className="absolute inset-0 rounded-full border border-primary/30 border-t-primary/80"
-              />
-              <motion.div 
-                animate={{ rotate: -360 }} 
-                transition={{ duration: 8, repeat: Infinity, ease: "linear" }}
-                className="absolute inset-[3px] rounded-full border border-primary/30 border-b-primary/80"
-              />
-            </div>
+            <OrbitLogo size={24} />
             Orbit
           </button>
           
@@ -221,19 +210,7 @@ export function PrivacyPolicy({ onNavigate }) {
         <div className="max-w-7xl mx-auto flex flex-col items-center gap-8 text-center sm:flex-row sm:justify-between sm:text-left">
           <div className="flex flex-col items-center sm:items-start w-full sm:w-auto">
             <button onClick={() => go('/')} className="font-heading font-black text-xl bg-gradient-to-r from-primary via-primary to-primary/70 bg-clip-text text-transparent flex items-center justify-center sm:justify-start gap-2">
-              <div className="relative flex items-center justify-center w-5 h-5">
-                <div className="absolute w-1.5 h-1.5 bg-primary rounded-full shadow-[0_0_10px_rgba(139,92,246,1)]"></div>
-                <motion.div 
-                  animate={{ rotate: 360 }} 
-                  transition={{ duration: 12, repeat: Infinity, ease: "linear" }}
-                  className="absolute inset-0 rounded-full border border-primary/30 border-t-primary/80"
-                />
-                <motion.div 
-                  animate={{ rotate: -360 }} 
-                  transition={{ duration: 8, repeat: Infinity, ease: "linear" }}
-                  className="absolute inset-[2px] rounded-full border border-primary/30 border-b-primary/80"
-                />
-              </div>
+              <OrbitLogo size={24} />
               Orbit
             </button>
             <p className="text-sm text-foreground/60 mt-2">One workspace for developers.</p>

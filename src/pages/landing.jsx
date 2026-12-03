@@ -1,6 +1,7 @@
 import { ArrowRight, Sparkles, Zap, Users, BarChart3, GitBranch, Lock, Keyboard, Check, FolderOpen, CheckSquare, Calendar, FileText, Search, Sliders, Timer, Cpu, Layers, Share2, FileCode, Eye, ChevronDown, Star, Quote, Sun, Moon } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { OrbitLogo } from '../components/orbit-logo.jsx';
 
 // Resolve the landing's initial theme: a saved preference wins, otherwise
 // default to dark.
@@ -59,22 +60,7 @@ export function LandingPage({ onEnter, onNavigate }) {
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           <div className="font-heading font-black text-2xl bg-gradient-to-r from-primary via-primary to-primary/70 bg-clip-text text-transparent cursor-pointer flex items-center gap-2">
-            <div className="relative flex items-center justify-center w-6 h-6">
-              {/* Inner glowing star */}
-              <div className="absolute w-2 h-2 bg-primary rounded-full shadow-[0_0_10px_rgba(139,92,246,1)]"></div>
-              {/* Ring 1 */}
-              <motion.div 
-                animate={{ rotate: 360 }} 
-                transition={{ duration: 12, repeat: Infinity, ease: "linear" }}
-                className="absolute inset-0 rounded-full border border-primary/30 border-t-primary/80"
-              />
-              {/* Ring 2 */}
-              <motion.div 
-                animate={{ rotate: -360 }} 
-                transition={{ duration: 8, repeat: Infinity, ease: "linear" }}
-                className="absolute inset-[3px] rounded-full border border-primary/30 border-b-primary/80"
-              />
-            </div>
+            <OrbitLogo size={24} />
             Orbit
           </div>
           <div className="hidden md:flex gap-12 text-sm font-semibold">
@@ -701,22 +687,7 @@ export function LandingPage({ onEnter, onNavigate }) {
         <div className="max-w-7xl mx-auto flex flex-col items-center gap-8 text-center sm:flex-row sm:justify-between sm:text-left">
           <div className="flex flex-col items-center sm:items-start w-full sm:w-auto">
             <div className="font-heading font-black text-xl bg-gradient-to-r from-primary via-primary to-primary/70 bg-clip-text text-transparent flex items-center justify-center sm:justify-start gap-2">
-              <div className="relative flex items-center justify-center w-5 h-5">
-                {/* Inner glowing star */}
-                <div className="absolute w-1.5 h-1.5 bg-primary rounded-full shadow-[0_0_10px_rgba(139,92,246,1)]"></div>
-                {/* Ring 1 */}
-                <motion.div 
-                  animate={{ rotate: 360 }} 
-                  transition={{ duration: 12, repeat: Infinity, ease: "linear" }}
-                  className="absolute inset-0 rounded-full border border-primary/30 border-t-primary/80"
-                />
-                {/* Ring 2 */}
-                <motion.div 
-                  animate={{ rotate: -360 }} 
-                  transition={{ duration: 8, repeat: Infinity, ease: "linear" }}
-                  className="absolute inset-[2px] rounded-full border border-primary/30 border-b-primary/80"
-                />
-              </div>
+              <OrbitLogo size={24} />
               Orbit
             </div>
             <p className="text-sm text-foreground/60 mt-2">One workspace for developers.</p>

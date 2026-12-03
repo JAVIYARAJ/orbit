@@ -4,6 +4,7 @@ import { useState, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { canAccessModule } from '../lib/permissions.js';
 import { fmtRelativeNotif } from '../lib/dateUtils.js';
+import { OrbitLogo } from './orbit-logo.jsx';
 
 // ─── Icons (inline SVG, 16px viewbox) ─────────────────────────────
 export const Icon = ({ name, size = 16 }) => {
@@ -247,11 +248,7 @@ export const Sidebar = ({
     />
     <aside className={'sb' + (mobileOpen ? ' mobile-open' : '')}>
       <div className="sb-brand">
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" style={{ flexShrink: 0 }}>
-          <circle cx="9" cy="9" r="3" fill="currentColor" />
-          <circle cx="9" cy="9" r="6" stroke="currentColor" strokeWidth="2" fill="none" />
-          <circle cx="9" cy="3" r="1.5" fill="currentColor" />
-        </svg>
+        <OrbitLogo size={26} />
         <span className="label">Orbit</span>
         <span className="v">v1.0</span>
       </div>

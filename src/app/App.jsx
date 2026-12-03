@@ -656,8 +656,8 @@ export default function App() {
       return `rgba(${parseInt(m[1],16)},${parseInt(m[2],16)},${parseInt(m[3],16)},${alpha})`;
     };
 
-    // Accent (same in both themes)
-    root.style.setProperty('--accent',       t.accent);
+    // Accent: slightly deepened in light mode so accent text reads on white
+    root.style.setProperty('--accent', isLight ? `color-mix(in srgb, ${t.accent} 82%, #000)` : t.accent);
     root.style.setProperty('--accent-tint',  hexToRgba(t.accent, 0.12));
     root.style.setProperty('--accent-tint-2',hexToRgba(t.accent, 0.22));
 
@@ -665,55 +665,8 @@ export default function App() {
     root.style.setProperty('--f-mono',    `'${t.monoFont}', ui-monospace, monospace`);
     root.style.setProperty('--f-display', `'${t.headingFont}', ui-sans-serif, sans-serif`);
 
-    if (isLight) {
-      // ── Light surfaces ──────────────────────────────────────────
-      // bg-0 = page canvas (slightly gray so cards lift off it)
-      // bg-1 = elevated surface: cards, panels, sidebar (white)
-      // bg-2 = secondary surface inside cards: inputs, nested content
-      // bg-3 = hover/active tint, tag backgrounds
-      // bg-4 = strong divider or active chip background
-      root.style.setProperty('--bg-0',  '#f0f0f5');   // page background
-      root.style.setProperty('--bg-1',  '#ffffff');   // cards, panels, sidebar
-      root.style.setProperty('--bg-2',  '#f5f5f8');   // inner content, inputs
-      root.style.setProperty('--bg-3',  '#eaeaef');   // hover, nested bg
-      root.style.setProperty('--bg-4',  '#dfdfe8');   // active chip, strong divider
-      // Borders — visible but not harsh
-      root.style.setProperty('--border',   '#e2e2ec');
-      root.style.setProperty('--border-2', '#d0d0dc');
-      root.style.setProperty('--border-3', '#bcbccc');
-      // Text — proper contrast hierarchy on white
-      root.style.setProperty('--text',   '#111118');  // primary — near-black
-      root.style.setProperty('--text-2', '#44445a');  // secondary
-      root.style.setProperty('--text-3', '#7a7a8e');  // muted labels
-      root.style.setProperty('--text-4', '#aaaabb');  // placeholders, disabled
-      // Glass — just solid in light mode, no blur effect
-      root.style.setProperty('--glass-bg',     '#ffffff');
-      root.style.setProperty('--glass-border', '#e2e2ec');
-    } else {
-      // ── Dark surfaces ───────────────────────────────────────────
-      if (t.surface === 'charcoal') {
-        root.style.setProperty('--bg-0', '#15151a');
-        root.style.setProperty('--bg-1', '#1a1a20');
-        root.style.setProperty('--bg-2', '#1f1f26');
-        root.style.setProperty('--bg-3', '#252530');
-        root.style.setProperty('--bg-4', '#2b2b38');
-      } else {
-        root.style.setProperty('--bg-0', '#09090b');
-        root.style.setProperty('--bg-1', '#0f0f14');
-        root.style.setProperty('--bg-2', '#14141b');
-        root.style.setProperty('--bg-3', '#1a1a23');
-        root.style.setProperty('--bg-4', '#212129');
-      }
-      root.style.setProperty('--border',   '#242430');
-      root.style.setProperty('--border-2', '#2d2d3a');
-      root.style.setProperty('--border-3', '#35353f');
-      root.style.setProperty('--text',   '#f0f0f2');
-      root.style.setProperty('--text-2', '#a0a0a8');
-      root.style.setProperty('--text-3', '#6a6a78');
-      root.style.setProperty('--text-4', '#45454f');
-      root.style.setProperty('--glass-bg',     'rgba(15,15,20,0.75)');
-      root.style.setProperty('--glass-border', 'rgba(36,36,48,0.5)');
-    }
+    // Surface, border and text colours live in styles/theme.css.
+    root.setAttribute('data-surface', t.surface);
 
     document.body.classList.toggle('texture-grid', !!t.texture && !isLight);
     document.body.classList.toggle('scanlines',    !!t.scanlines && !isLight);
@@ -977,7 +930,7 @@ export default function App() {
           options={['#0099ff','#0175C2','#7C3AED','#16A34A','#D97706','#EF4444']}
           onChange={v => setTweak('accent', v)} />
         <TweakRadio label="Surface" value={t.surface}
-          options={[{value:'true-black',label:'True black'},{value:'charcoal',label:'Charcoal'}]}
+          options={[{value:'true-black',label:'Midnight'},{value:'charcoal',label:'Charcoal'}]}
           onChange={v => setTweak('surface', v)} />
         <TweakToggle label="Grid texture" value={t.texture} onChange={v => setTweak('texture', v)} />
         <TweakToggle label="Scanlines (CRT)" value={t.scanlines} onChange={v => setTweak('scanlines', v)} />

@@ -5,6 +5,7 @@ import { Icon } from '../components/shell.jsx';
 import { supabase } from '../lib/supabase.js';
 import { acceptInvite, getInviteByToken } from '../lib/db.js';
 import { useAuthConfig } from '../lib/useRemoteConfig.js';
+import { OrbitLogo } from '../components/orbit-logo.jsx';
 
 // Pills sit on the actual ring edges.
 // SVG viewBox=400×400, center=(200,200).
@@ -171,11 +172,7 @@ export const AuthPage = ({ onAuth }) => {
 
         {/* Logo */}
         <div className="auth-logo">
-          <svg width="20" height="20" viewBox="0 0 18 18" fill="none" style={{ flexShrink: 0 }}>
-            <circle cx="9" cy="9" r="3" fill="currentColor" />
-            <circle cx="9" cy="9" r="6" stroke="currentColor" strokeWidth="2" fill="none" />
-            <circle cx="9" cy="3" r="1.5" fill="currentColor" />
-          </svg>
+          <OrbitLogo size={26} />
           <span>Orbit</span>
           <span className="auth-logo-ver">v1.0</span>
         </div>
@@ -273,11 +270,7 @@ export const AuthPage = ({ onAuth }) => {
             {/* Unified mobile header */}
             <div className="auth-m-header">
               <div className="auth-m-logo">
-                <svg width="28" height="28" viewBox="0 0 18 18" fill="none">
-                  <circle cx="9" cy="9" r="3" fill="currentColor" />
-                  <circle cx="9" cy="9" r="6" stroke="currentColor" strokeWidth="2" fill="none" />
-                  <circle cx="9" cy="3" r="1.5" fill="currentColor" />
-                </svg>
+                <OrbitLogo size={34} />
                 <span>Orbit</span>
               </div>
               <div className="auth-m-subtitle">Developer Workspace</div>
@@ -289,7 +282,7 @@ export const AuthPage = ({ onAuth }) => {
                 <div className="auth-form-head">
                   <h2>
                     {googleAuthOnly ? 'Welcome to Orbit' :
-                      mode === 'login' ? 'Welcomee to Orbit' :
+                      mode === 'login' ? 'Welcome to Orbit' :
                         mode === 'signup' ? 'Create account' :
                           'Reset password'}
                   </h2>
@@ -549,11 +542,7 @@ export const ResetPasswordPage = ({ onDone }) => {
         <div className="auth-glow auth-glow-2" />
         <div className="auth-glow auth-glow-3" />
         <div className="auth-logo">
-          <svg width="20" height="20" viewBox="0 0 18 18" fill="none" style={{ flexShrink: 0 }}>
-            <circle cx="9" cy="9" r="3" fill="currentColor" />
-            <circle cx="9" cy="9" r="6" stroke="currentColor" strokeWidth="2" fill="none" />
-            <circle cx="9" cy="3" r="1.5" fill="currentColor" />
-          </svg>
+          <OrbitLogo size={26} />
           <span>Orbit</span>
           <span className="auth-logo-ver">v1.0</span>
         </div>
@@ -596,11 +585,7 @@ export const ResetPasswordPage = ({ onDone }) => {
           {/* Mobile-only brand header */}
           <div className="auth-m-header">
             <div className="auth-m-logo">
-              <svg width="28" height="28" viewBox="0 0 18 18" fill="none">
-                <circle cx="9" cy="9" r="3" fill="currentColor" />
-                <circle cx="9" cy="9" r="6" stroke="currentColor" strokeWidth="2" fill="none" />
-                <circle cx="9" cy="3" r="1.5" fill="currentColor" />
-              </svg>
+              <OrbitLogo size={34} />
               <span>Orbit</span>
             </div>
             <div className="auth-m-subtitle">Developer Workspace</div>

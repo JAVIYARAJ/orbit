@@ -1,0 +1,195 @@
+/* ───────────────────────────────────────────────────────────────
+   Orbit design layer. Loaded last: owns colour tokens for both
+   themes and the shared look and spacing of controls.
+   ─────────────────────────────────────────────────────────────── */
+
+/* ───── Tokens ───── */
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-0: #0f1117;
+  --bg-1: #171a22;
+  --bg-2: #1e222c;
+  --bg-3: #272c38;
+  --bg-4: #323846;
+  --border: #292e3a;
+  --border-2: #373e4d;
+  --border-3: #4a5265;
+  --text: #eceef3;
+  --text-2: #b7bdcc;
+  --text-3: #8d95a8;
+  --text-4: #6b7387;
+  --glass-bg: var(--bg-2);
+  --glass-border: var(--border-2);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.5);
+}
+
+:root[data-theme="dark"][data-surface="charcoal"] {
+  --bg-0: #17181c;
+  --bg-1: #1f2126;
+  --bg-2: #26282f;
+  --bg-3: #2f323a;
+  --bg-4: #3a3e48;
+  --border: #30333b;
+  --border-2: #3f434d;
+  --border-3: #525764;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg-0: #f5f6f9;
+  --bg-1: #ffffff;
+  --bg-2: #f4f5f8;
+  --bg-3: #e9ebf1;
+  --bg-4: #dde0e9;
+  --border: #e3e5ed;
+  --border-2: #d1d5e0;
+  --border-3: #b6bccb;
+  --text: #141720;
+  --text-2: #454b5c;
+  --text-3: #666d80;
+  --text-4: #959cad;
+  --glass-bg: var(--bg-1);
+  --glass-border: var(--border-2);
+  --shadow-sm: 0 1px 2px rgba(20, 23, 32, 0.06);
+  --shadow-lg: 0 16px 40px rgba(20, 23, 32, 0.14);
+}
+
+/* Names used across modules that were never defined */
+:root {
+  --text-1: var(--text);
+  --bg-hover: var(--bg-3);
+  --bg-3-hover: var(--bg-4);
+  --border-hi: var(--border-3);
+  --surface-3: var(--bg-3);
+  --danger: #ef4444;
+  --red-muted: rgba(239, 68, 68, 0.12);
+  --bg-green: rgba(34, 197, 94, 0.12);
+  --primary-fade: var(--accent-tint);
+  --f-ui: var(--f-body);
+  --f-sans: var(--f-body);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+}
+
+/* ───── Base ───── */
+body { letter-spacing: 0; font-size: 13.5px; }
+::selection { background: var(--accent-tint-2); }
+:where(button, a, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--border-3); }
+
+/* ───── Shell ───── */
+.sb, .tb { background: var(--bg-1); }
+.tb { backdrop-filter: none; }
+.sb-brand { padding-top: 18px; padding-bottom: 16px; }
+.sb-brand .dot { box-shadow: none; }
+.sb-nav-item { min-height: 36px; border-radius: var(--radius-sm); font-size: 13px; }
+.tb-search { max-width: 440px; min-height: 38px; font-family: var(--f-body); font-size: 13px; text-align: left; }
+.tb-search:focus-within { box-shadow: 0 0 0 3px var(--accent-tint); }
+.tb-timer { min-height: 38px; border-radius: var(--radius-sm); box-shadow: none; }
+.tb-timer:hover { transform: none; }
+
+/* ───── Page header ───── */
+.page, .page-wide { padding-top: 24px; }
+.page-head { margin-bottom: 20px; padding-bottom: 18px; gap: 16px; flex-wrap: wrap; }
+.page-head h1 { font-size: 26px; line-height: 1.2; color: var(--text); }
+.page-head .crumb { margin-bottom: 4px; }
+.page-head .sub { margin-top: 4px; }
+.page-head .actions { flex-wrap: wrap; align-items: center; }
+
+/* ───── Buttons ───── */
+.btn {
+  min-height: 36px;
+  justify-content: center;
+  padding: 7px 14px;
+  font-size: 12.5px;
+  backdrop-filter: none;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.btn.sm { min-height: 30px; padding: 5px 10px; font-size: 12px; }
+.btn:hover { background: var(--bg-3); border-color: var(--border-3); box-shadow: none; }
+.btn.primary,
+.btn.primary:hover,
+[data-theme="light"] .btn.primary,
+[data-theme="light"] .btn.primary:hover {
+  background: color-mix(in srgb, var(--accent) 82%, #000) !important;
+  border-color: transparent !important;
+  color: #fff !important;
+  box-shadow: var(--shadow-sm) !important;
+}
+.btn.primary:hover { filter: brightness(1.12); }
+.btn.ghost { background: transparent; border-color: transparent; color: var(--text-2); }
+.btn.ghost:hover { background: var(--bg-3); color: var(--text); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* ───── Surfaces ───── */
+.card {
+  background: var(--bg-1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  backdrop-filter: none;
+}
+.card:hover { border-color: var(--border-2); }
+[data-theme="light"] .card:hover { transform: none; }
+
+/* ───── Form controls ───── */
+:where(input:not([type="checkbox"], [type="radio"], [type="range"], [type="color"]), select, textarea) {
+  accent-color: var(--accent);
+}
+:root[data-theme="dark"] :where(input, textarea, select)::placeholder { color: var(--text-4); }
+:root[data-theme="dark"] select option { background: var(--bg-2); color: var(--text); }
+
+/* ───── Labels and pills: legible minimum size ───── */
+.pill { font-size: 10px; }
+.pill.planning, .pill.muted { color: var(--text-2); }
+.tag-more, .kbd-key, .tb-search .kbd, .sb-brand .v { font-size: 10px; }
+:root[data-theme="light"] .pill.progress { color: color-mix(in srgb, var(--accent) 75%, #000); }
+:root[data-theme="light"] .pill.review { color: #a35c00; }
+:root[data-theme="light"] .pill.done { color: #14743a; }
+:root[data-theme="light"] .pill.hold { color: #c22626; }
+
+/* ───── Kanban ───── */
+.kcol { background: var(--bg-1); border-color: var(--border); border-radius: var(--radius-md); }
+.tcard { background: var(--bg-2); border-color: var(--border-2); border-radius: var(--radius-sm); }
+.tcard:hover { border-color: var(--border-3); box-shadow: var(--shadow-sm); }
+[data-theme="light"] .tcard { background: var(--bg-1) !important; }
+[data-theme="light"] .kcol, [data-theme="light"] .kcol-body { background: var(--bg-2) !important; }
+
+/* ───── Tables ───── */
+.tbl th { color: var(--text-3); font-size: 10.5px; }
+.tbl td { border-bottom-color: var(--border); }
+.tbl tr:hover td { background: var(--bg-2); }
+
+/* ───── Accent contrast ───── */
+:root[data-theme="dark"] { --accent-hi: color-mix(in srgb, var(--accent) 65%, #fff) !important; }
+:root[data-theme="light"] {
+  --accent-hi: color-mix(in srgb, var(--accent) 80%, #000) !important;
+  /* Darker status hues so they stay readable on white */
+  --st-planning: #5c6478;
+  --st-progress: #0369b8;
+  --st-review: #a35c00;
+  --st-done: #14743a;
+  --st-hold: #c22626;
+  --p3: #6b7387;
+}
+
+/* ───── Sidebar: compact enough to show every module at 900px tall ───── */
+.sb-nav { gap: 1px; }
+.sb-item { min-height: 32px; padding: 5px 12px; }
+.sb-item:hover { border-color: transparent; background: var(--bg-3); }
+.sb-item.active:hover { background: var(--accent-tint); }
+.app:not(.collapsed) .sb-section { padding-top: 12px; padding-bottom: 4px; font-size: 10px; }
+
+/* ───── Task cards ───── */
+.tcard { min-height: 104px; }
+.tcard .id, .tcard .proj, .tcard .foot, .tcard .subs { font-size: 11px; }
+.tcard .proj { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.kcol-h .t, .kcol-h .c { font-size: 11px; }
+
+/* Tailwind's `ring` utility collides with the progress ring's class name */
+.ring-wrap .ring { box-shadow: none; }
